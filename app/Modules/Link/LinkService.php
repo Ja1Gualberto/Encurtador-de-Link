@@ -14,6 +14,6 @@ class LinkService
 
     public function cadastrar()
     {
-    
+      
     }
 }
