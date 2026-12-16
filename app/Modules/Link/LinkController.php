@@ -12,10 +12,17 @@ class LinkController extends Controller
     private LinkService $service,
   ){}
   
+  public function listarLinks()
+  {
+    return $this->jsonSuccess($this->service->listarLinks());
+  }
+  
   public function cadastrar(CreateLink $request)
   {
     $result = $this->service->cadastrar($request->validated());
     
-    return $result;
+    // $teste = $this->service->getLinks();
+    
+    return $teste;
   }
 }

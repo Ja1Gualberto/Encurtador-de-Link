@@ -11,6 +11,7 @@ Route::middleware(['auth', 'verified'])->group(function () {
     Route::prefix('link')->as('link.')->controller(LinkController::class)->group(function () {
       
       Route::post('cadastrar', 'cadastrar')->name('cadastrarLink');
+      Route::get('listar-links', 'listarLinks')->name('listarLink');
     });
 });
 
